@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# .NET
+**/[Bb]in/
+**/[Oo]bj/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+bun.lockb
+
+# Copied files
+*copy.json
+*lock copy.json
+
+# Rider
+.idea/
